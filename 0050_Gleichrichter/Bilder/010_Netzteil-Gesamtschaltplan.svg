@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="213.12187mm"
+   height="57.238186mm"
+   viewBox="0 0 805.49999 216.3333"
+   version="1.1"
+   id="svg40"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="010_Netzteil-Gesamtschaltplan.svg"
+   inkscape:export-filename="010_Netzteil-Gesamtschaltplan.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs34">
+    <!-- ===== Schaltsymbole aus Vorlage Schaltplan_7px_Raster.svg ===== -->
+    <!-- Alle Symbole: Anschlussleitungen in lokaler x-Achse von 0 bis 63 (9 x 7px), Strichdicke 2px -->
+    <!-- Widerstand (IEC-Rechteck), Vorlage g1215 -->
+    <g
+       id="Widerstand">
+      <rect
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         width="35"
+         height="14"
+         x="14"
+         y="-7"
+         id="rect2" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 0,0 H 14"
+         id="path4" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 49,0 H 63"
+         id="path6" />
+    </g>
+    <!-- Kondensator ungepolt, Vorlage g1225 -->
+    <g
+       id="Kondensator">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 0,0 H 28"
+         id="path9" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 28,-14 V 14"
+         id="path11" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 35,-14 V 14"
+         id="path13" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 35,0 H 63"
+         id="path15" />
+    </g>
+    <!-- Kondensator gepolt (Elko) mit +-Zeichen, Vorlage g1616 -->
+    <g
+       id="Elko">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 0,0 H 24.5"
+         id="path18" />
+      <rect
+         style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         width="7"
+         height="28"
+         x="24.5"
+         y="-14"
+         id="rect20" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 38.5,-14 V 14"
+         id="path22" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 38.5,0 H 63"
+         id="path24" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 10.5,-10.5 h 7"
+         id="path26" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 14,-14 v 7"
+         id="path28" />
+    </g>
+    <!-- Diode, Vorlage g1260-5 (Dreieck zeigt in lokaler +x-Richtung) -->
+    <g
+       id="Diode">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 0,0 H 63"
+         id="path31" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 24.5,-10.5 v 21 L 42,0 Z"
+         id="path33" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 42,-10.5 v 21"
+         id="path35" />
+    </g>
+    <!-- Zenerdiode, Vorlage g1356 -->
+    <g
+       id="Zenerdiode">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 0,0 H 63"
+         id="path38" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 24.5,-10.5 v 21 L 42,0 Z"
+         id="path40" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 38.5,7 v 3.5 H 42 v -21 h 3.5 V -7"
+         id="path42" />
+    </g>
+    <!-- LED, Vorlage g1789 (vertikal, leuchtet nach oben rechts) -->
+    <g
+       id="LED">
+      <g
+         transform="rotate(90)"
+         id="g51">
+        <path
+           style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+           d="M 0,0 H 63"
+           id="path45" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+           d="m 24.5,-10.5 v 21 L 42,0 Z"
+           id="path47" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+           d="m 42,-10.5 v 21"
+           id="path49" />
+      </g>
+      <path
+         style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 17.5,28 28,38.5"
+         id="path53" />
+      <path
+         style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 14,35 24.5,45.5"
+         id="path55" />
+      <path
+         style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 27.999966,38.499966 -3.5,-7 -3.5,3.5 7,3.5"
+         id="path57" />
+      <path
+         style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 24.5,45.5 -3.5,-7 -3.5,3.5 7,3.5"
+         id="path59" />
+    </g>
+    <!-- Spule (Wicklung), Vorlage g168 auf 0..63 normiert -->
+    <g
+       id="Spule">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 0,0 H 10.5"
+         id="path62" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 10.5,0 c 0,-10.5 14,-10.5 14,0"
+         id="path64" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 24.5,0 c 0,-10.5 14,-10.5 14,0"
+         id="path66" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 38.5,0 c 0,-10.5 14,-10.5 14,0"
+         id="path68" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 52.5,0 H 63"
+         id="path70" />
+    </g>
+    <!-- Wechselspannungsquelle (Kreis mit Sinus), aufbauend auf Vorlage g1435 -->
+    <g
+       id="QuelleAC">
+      <circle
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         cx="0"
+         cy="35"
+         r="14"
+         id="circle73" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 0,0 V 21"
+         id="path75" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 0,49 V 63"
+         id="path77" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M -10.5,35 C -7,25 -3.5,25 0,35 3.5,45 7,45 10.5,35"
+         id="path79" />
+    </g>
+    <!-- Massezeichen, Vorlage g1513 -->
+    <g
+       id="Masse">
+      <path
+         style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M 0,0 V 10.5"
+         id="path82" />
+      <path
+         style="fill:#000000;stroke:#000000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="M -7,10.5 H 7"
+         id="path84" />
+    </g>
+    <!-- Lötpunkt / Knoten, Vorlage path2012 -->
+    <circle
+       style="fill:#000000;stroke:none"
+       id="Knoten"
+       cx="0"
+       cy="0"
+       r="3.5" />
+    <!-- Kreuzung ohne Verbindung, Vorlage path1980 -->
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       id="Kreuzung"
+       cx="0"
+       cy="0"
+       r="3.5" />
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.75"
+     inkscape:cx="357.33333"
+     inkscape:cy="220"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     inkscape:document-rotation="0"
+     showgrid="true"
+     inkscape:snap-object-midpoints="true"
+     inkscape:window-width="1280"
+     inkscape:window-height="763"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:snap-text-baseline="true"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:grid
+       type="xygrid"
+       id="grid42"
+       spacingx="7"
+       spacingy="7"
+       empspacing="3"
+       originx="-6.4999998"
+       originy="-304.86671" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata37">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Schaltplan"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-6.5,-304.86669)">
+    <!-- Titel -->
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       x="378"
+       y="315"
+       id="text-titel"><tspan
+         sodipodi:role="line"
+         x="378"
+         y="315"
+         id="tspan93">Netzteil – Gesamtschaltplan (230 V~ → +5 V)</tspan></text>
+    <!-- ===== Kennzeichnungs-Rahmen der einzelnen Stufen (7px-Raster) ===== -->
+    <rect
+       x="7"
+       y="357"
+       width="84"
+       height="112.00001"
+       id="rahmen-netz"
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-dasharray:3.5, 1.75;stroke-dashoffset:0" />
+    <rect
+       x="105"
+       y="357"
+       width="77"
+       height="111.99999"
+       id="rahmen-trafo"
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-dasharray:3.5, 1.75;stroke-dashoffset:0" />
+    <rect
+       x="273"
+       y="336"
+       width="98"
+       height="161"
+       id="rahmen-bruecke"
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-dasharray:3.5, 1.75;stroke-dashoffset:0" />
+    <rect
+       x="392"
+       y="336"
+       width="105"
+       height="161"
+       id="rahmen-glaettung"
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-dasharray:3.5, 1.75;stroke-dashoffset:0" />
+    <rect
+       x="518"
+       y="329"
+       width="182"
+       height="168"
+       id="rahmen-regler"
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-dasharray:3.5, 1.75;stroke-dashoffset:0" />
+    <rect
+       x="728"
+       y="336"
+       width="42"
+       height="161"
+       id="rahmen-last"
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-dasharray:3.5, 1.75;stroke-dashoffset:0" />
+    <text
+       x="63"
+       y="518"
+       text-anchor="middle"
+       id="lbl-netz"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">Netz</text>
+    <text
+       x="150.5"
+       y="518"
+       text-anchor="middle"
+       id="lbl-trafo"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">Netztrafo</text>
+    <text
+       x="311.5"
+       y="518"
+       text-anchor="middle"
+       id="lbl-bruecke"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">Brückengleichrichter</text>
+    <text
+       x="420"
+       y="518"
+       text-anchor="middle"
+       id="lbl-glaettung"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">Glättung</text>
+    <text
+       x="612.5"
+       y="518"
+       text-anchor="middle"
+       id="lbl-regler"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">Linearspannungsregler 7805</text>
+    <text
+       x="749"
+       y="518"
+       text-anchor="middle"
+       id="lbl-last"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">Last</text>
+    <!-- ===== Verbindungsleitungen (alle Eckpunkte auf 7px-Raster) ===== -->
+    <path
+       d="M 63,370.99999 V 378"
+       id="path110"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 63,441 v 6.99999"
+       id="path112"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 63,370.99999 h 63"
+       id="path114"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 63,447.99999 h 63"
+       id="path116"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="M 126,370.99999 V 378"
+       id="path118"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 126,441 v 6.99999"
+       id="path120"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 175,371 v 7"
+       id="path122"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 175,441 v 7"
+       id="path126"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 147,385 v 49"
+       id="path132"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="m 154,385 v 49"
+       id="path134"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="M 287,350 H 574"
+       id="path136"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="M 637,350 H 742"
+       id="path138"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="M 287,490 H 742"
+       id="path140"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       d="m 420,350 v 49"
+       id="path142"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="m 420,462 v 28"
+       id="path144"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="m 539,350 v 49"
+       id="path146"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="m 539,462 v 28"
+       id="path148"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="m 679,350 v 49"
+       id="path150"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="m 679,462 v 28"
+       id="path152"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="m 742,350 v 49"
+       id="path154"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="m 742,462 v 28"
+       id="path156"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       d="M 605.5,378 V 490"
+       id="path158"
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <!-- ===== Schaltsymbole (Vorlage) ===== -->
+    <circle
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       cx="63"
+       cy="413"
+       r="14"
+       id="circle576" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 63,378 v 21"
+       id="path578" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 63,427 v 14"
+       id="path580" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 52.5,413 c 3.5,-10 7,-10 10.5,0 3.5,10 7,10 10.5,0"
+       id="path582" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 126,378 v 10.5"
+       id="path586" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 126,388.5 c 10.5,0 10.5,14 0,14"
+       id="path588" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 126,402.5 c 10.5,0 10.5,14 0,14"
+       id="path590" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 126,416.5 c 10.5,0 10.5,14 0,14"
+       id="path592" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 126,430.5 V 441"
+       id="path594" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 175,441 V 430.5"
+       id="path598" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 175,430.5 c -10.5,0 -10.5,-14 0,-14"
+       id="path600" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 175,416.5 c -10.5,0 -10.5,-14 0,-14"
+       id="path602" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 175,402.5 c -10.5,0 -10.5,-14 0,-14"
+       id="path604" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 175,388.5 V 378"
+       id="path606" />
+    <g
+       id="g906"
+       transform="rotate(-90,315,378)">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 280,350 h 63"
+         id="path610" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 304.5,339.5 v 21 L 322,350 Z"
+         id="path612" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 322,339.5 v 21"
+         id="path614" />
+    </g>
+    <g
+       id="g906-3"
+       transform="rotate(-90,353.5,416.5)">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 280,350 h 63"
+         id="path610-6" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 304.5,339.5 v 21 L 322,350 Z"
+         id="path612-7" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 322,339.5 v 21"
+         id="path614-5" />
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 420,462 V 437.5"
+       id="path642" />
+    <rect
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       width="7"
+       height="28"
+       x="-437.5"
+       y="406"
+       id="rect644"
+       transform="rotate(-90)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 406,423.5 h 28"
+       id="path646" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 420,423.5 V 399"
+       id="path648" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 409.5,451.5 v -7"
+       id="path650" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 406,448 h 7"
+       id="path652" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 539,462 V 434"
+       id="path656" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 525,434 h 28"
+       id="path658" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 525,427 h 28"
+       id="path660" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 539,427 V 399"
+       id="path662" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 679,462 V 434"
+       id="path666" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 665,434 h 28"
+       id="path668" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 665,427 h 28"
+       id="path670" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 679,427 V 399"
+       id="path672" />
+    <rect
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       width="35"
+       height="14"
+       x="-448"
+       y="735"
+       id="rect676"
+       transform="rotate(-90)" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 742,462 V 448"
+       id="path678" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 742,413 V 399"
+       id="path680" />
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 605.5,490 v 10.5"
+       id="path690" />
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 598.5,500.5 h 14"
+       id="path692" />
+    <!-- ===== 7805 als Rechteck (TO-220: 1=IN links, 2=GND unten, 3=OUT rechts) ===== -->
+    <rect
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       id="7805"
+       width="63"
+       height="42"
+       x="574"
+       y="336" />
+    <!-- ===== Knotenpunkte und Kreuzung ===== -->
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use189"
+       cx="420"
+       cy="350"
+       r="3.5" />
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use189-3"
+       cx="287"
+       cy="406"
+       r="3.5" />
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use191"
+       cx="539"
+       cy="350"
+       r="3.5" />
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use193"
+       cx="679"
+       cy="350"
+       r="3.5" />
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use201"
+       cx="420"
+       cy="490"
+       r="3.5" />
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use203"
+       cx="539"
+       cy="490"
+       r="3.5" />
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use205"
+       cx="605.5"
+       cy="490"
+       r="3.5" />
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use207"
+       cx="679"
+       cy="490"
+       r="3.5" />
+    <!-- Spannungspfeil-Kopf U_aus -->
+    <path
+       d="M 784,469 V 357"
+       id="path160"
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 784,483 -3.5,-14 h 7 z"
+       id="pfeil-uaus" />
+    <path
+       d="m 189.5,427.5 v -49"
+       id="path160-6"
+       style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 189.5,441.5 -3.5,-14 h 7 z"
+       id="pfeil-uaus-1"
+       sodipodi:nodetypes="cccc" />
+    <!-- ===== Texte (Schrift: 10 pt = 13.3333px, sans-serif; Hoch-/Tiefstellung: 65% baseline-shift:sub) ===== -->
+    <text
+       x="34.346634"
+       y="443.66666"
+       text-anchor="middle"
+       id="t-230v"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none"><tspan
+         sodipodi:role="line"
+         id="tspan2141"
+         x="34.346634"
+         y="443.66666">230 V~</tspan><tspan
+         sodipodi:role="line"
+         id="tspan2143"
+         x="34.346634"
+         y="460.33328">50Hz</tspan></text>
+    <text
+       x="194.94667"
+       y="410.33334"
+       id="t-u2"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">u<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan215">2</tspan> ≈ 9 V~</text>
+    <text
+       x="441"
+       y="427"
+       id="t-c1"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">C1</text>
+    <text
+       x="441"
+       y="443.66663"
+       id="t-c1w"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">1000 µF</text>
+    <text
+       x="560"
+       y="427"
+       id="t-c2"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">C2</text>
+    <text
+       x="560"
+       y="443.66663"
+       id="t-c2w"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">100 nF</text>
+    <text
+       x="672"
+       y="427"
+       text-anchor="end"
+       id="t-c3"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">C3</text>
+    <text
+       x="672"
+       y="443.66663"
+       text-anchor="end"
+       id="t-c3w"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">100 nF</text>
+    <text
+       x="754.70667"
+       y="429.51999"
+       id="t-rl"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">R<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan231">L</tspan></text>
+    <text
+       x="308.38666"
+       y="371"
+       text-anchor="middle"
+       id="t-d1"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">D1</text>
+    <text
+       x="308"
+       y="448"
+       text-anchor="middle"
+       id="t-d2"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">D2</text>
+    <text
+       x="357.38666"
+       y="370.86667"
+       text-anchor="middle"
+       id="t-d3"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">D3</text>
+    <text
+       x="357"
+       y="448"
+       text-anchor="middle"
+       id="t-d4"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">D4</text>
+    <text
+       x="552.46667"
+       y="343"
+       id="t-in"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">IN</text>
+    <text
+       x="672"
+       y="343"
+       text-anchor="end"
+       id="t-out"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">OUT</text>
+    <text
+       x="609.06671"
+       y="394.65332"
+       id="t-p2"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">GND</text>
+    <text
+       x="788.7467"
+       y="422.51999"
+       id="t-5v"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;fill:#000000;fill-opacity:1;stroke:none">+5V</text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:13.3333px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;text-anchor:middle;fill:#000000;fill-opacity:1;stroke:none"
+       x="605.5"
+       y="357"
+       id="t-7805"><tspan
+         sodipodi:role="line"
+         x="605.5"
+         y="357"
+         id="tspan249">7805</tspan></text>
+    <!-- ===== Hinweis auf die Zeichenkonventionen (wie in der Vorlage) ===== -->
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
+       d="M 287,427 V 413"
+       id="path1118" />
+    <g
+       id="g906-35"
+       transform="rotate(-90,339.5,353.5)">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 280,350 h 63"
+         id="path610-62" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 304.5,339.5 v 21 L 322,350 Z"
+         id="path612-9" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 322,339.5 v 21"
+         id="path614-1" />
+    </g>
+    <g
+       id="g906-3-2"
+       transform="rotate(-90,378,392)">
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 280,350 h 63"
+         id="path610-6-7" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 304.5,339.5 v 21 L 322,350 Z"
+         id="path612-7-0" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none"
+         d="m 322,339.5 v 21"
+         id="path614-5-9" />
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
+       d="M 336,427 V 413"
+       id="path1236" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
+       d="M 287,406 H 259 V 371 H 175"
+       id="path1238" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"
+       d="m 336,427 h -77 v 21 h -84"
+       id="path1240" />
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use189-0"
+       cx="336"
+       cy="427"
+       r="3.5" />
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use189-6"
+       cx="336"
+       cy="490"
+       r="3.5" />
+    <circle
+       style="fill:#000000;stroke:none"
+       id="use189-2"
+       cx="336"
+       cy="350"
+       r="3.5" />
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "bierner.github-markdown-preview",
+    "bierner.markdown-yaml-preamble",
+    "chrischinchilla.vscode-pandoc",
+    "davidanson.vscode-markdownlint",
+    "marp-team.marp-vscode",
+    "shd101wyy.markdown-preview-enhanced",
+    "streetsidesoftware.code-spell-checker",
+    "streetsidesoftware.code-spell-checker-austrian-german",
+    "tomoki1207.pdf",
+  ]
+}

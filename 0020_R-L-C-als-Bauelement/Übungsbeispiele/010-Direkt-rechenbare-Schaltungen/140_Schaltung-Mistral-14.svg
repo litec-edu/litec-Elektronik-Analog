@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <defs>
+    <pattern id="g1" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1,0 H0 V1" style="fill:none;stroke:#f0f0f0"/></pattern>
+    <pattern id="g7" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M7,0 H0 V7" style="fill:none;stroke:#d9d9d9"/></pattern>
+  </defs>
+  <rect width="280" height="280" fill="url(#g1)"/>
+  <rect width="280" height="280" fill="url(#g7)"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M21,42 H70"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M21,42 V63"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M133,42 H217"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M21,126 V266"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M133,168 V266"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M217,168 V189"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M217,252 V266"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M21,266 H217"/>
+  <g transform="translate(21,63)">
+    <circle cx="0" cy="35" r="14" style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M-14,35 H14"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 V21"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,49 V63"/>
+    <circle cx="0" cy="10.5" r="3.5" style="fill:#000"/>
+    <path style="fill:#000;stroke:#000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" d="M0,-14 L-3.5,0 H3.5 Z"/>
+  </g>
+  <g transform="translate(70,42)">
+    <rect x="14" y="-7" width="35" height="14" style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 H14"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M49,0 H63"/>
+  </g>
+  <g transform="translate(133,42) rotate(90)">
+    <rect x="14" y="-7" width="35" height="14" style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 H14"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M49,0 H63"/>
+  </g>
+  <g transform="translate(133,105) rotate(90)">
+    <rect x="14" y="-7" width="35" height="14" style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 H14"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M49,0 H63"/>
+  </g>
+  <g transform="translate(217,42) rotate(90)">
+    <rect x="14" y="-7" width="35" height="14" style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 H14"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M49,0 H63"/>
+  </g>
+  <g transform="translate(217,105) rotate(90)">
+    <rect x="14" y="-7" width="35" height="14" style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 H14"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M49,0 H63"/>
+  </g>
+  <g transform="translate(217,189) rotate(90)">
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 H10.5"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M10.5,0 C10.5,-10.5 24.5,-10.5 24.5,0"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M24.5,0 C24.5,-10.5 38.5,-10.5 38.5,0"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M38.5,0 C38.5,-10.5 52.5,-10.5 52.5,0"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M52.5,0 H63"/>
+  </g>
+  <path style="fill:#000;stroke:#000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" d="M217,168 L213.5,182 H220.5 Z"/>
+  <circle cx="133" cy="42" r="3.5" style="fill:#000"/>
+  <circle cx="133" cy="266" r="3.5" style="fill:#000"/>
+  <circle cx="105" cy="266" r="3.5" style="fill:#000"/>
+  <g transform="translate(105,266)">
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 V10.5"/>
+    <path style="fill:none;stroke:#000;stroke-width:3;stroke-linecap:round" d="M-7,10.5 H7"/>
+  </g>
+  <text x="42" y="84" style="font-size:13.3333px;font-family:sans-serif;fill:#000">Iq</text>
+  <text x="42" y="101" style="font-size:13.3333px;font-family:sans-serif;fill:#000">6mA</text>
+  <text x="101.5" y="28" style="font-size:13.3333px;font-family:sans-serif;fill:#000;text-anchor:middle">R1 2kΩ</text>
+  <text x="147" y="63" style="font-size:13.3333px;font-family:sans-serif;fill:#000">R2</text>
+  <text x="147" y="80" style="font-size:13.3333px;font-family:sans-serif;fill:#000">1kΩ</text>
+  <text x="147" y="126" style="font-size:13.3333px;font-family:sans-serif;fill:#000">R4</text>
+  <text x="147" y="143" style="font-size:13.3333px;font-family:sans-serif;fill:#000">1kΩ</text>
+  <text x="203" y="63" style="font-size:13.3333px;font-family:sans-serif;fill:#000;text-anchor:end">R3</text>
+  <text x="203" y="80" style="font-size:13.3333px;font-family:sans-serif;fill:#000;text-anchor:end">2kΩ</text>
+  <text x="203" y="126" style="font-size:13.3333px;font-family:sans-serif;fill:#000;text-anchor:end">R5</text>
+  <text x="203" y="143" style="font-size:13.3333px;font-family:sans-serif;fill:#000;text-anchor:end">2kΩ</text>
+  <text x="231" y="175" style="font-size:13.3333px;font-family:sans-serif;fill:#000">iL(0)</text>
+  <text x="231" y="192" style="font-size:13.3333px;font-family:sans-serif;fill:#000">1mA</text>
+  <text x="231" y="217" style="font-size:13.3333px;font-family:sans-serif;fill:#000">L1</text>
+  <text x="231" y="234" style="font-size:13.3333px;font-family:sans-serif;fill:#000">1mH</text>
+</svg>

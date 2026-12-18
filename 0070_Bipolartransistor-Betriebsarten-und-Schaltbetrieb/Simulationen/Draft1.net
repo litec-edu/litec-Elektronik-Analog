@@ -1,0 +1,11 @@
+*
+R1 VCC D1A 1k
+D1 D1A 0 1N4148
+V1 VCC 0 3.3V
+R2 VCC D2K 1k
+D2 0 D2K 1N4148
+.model D D
+.lib C:\users\zukw\AppData\Local\LTspice\lib\cmp\standard.dio
+.dc V1 0 5V 10mV
+.backanno
+.end

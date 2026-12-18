@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="322" height="252" viewBox="0 0 322 252">
+  <defs>
+    <pattern id="g1" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1,0 H0 V1" style="fill:none;stroke:#f0f0f0"/></pattern>
+    <pattern id="g7" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M7,0 H0 V7" style="fill:none;stroke:#d9d9d9"/></pattern>
+  </defs>
+  <rect width="322" height="252" fill="url(#g1)"/>
+  <rect width="322" height="252" fill="url(#g7)"/>
+
+  <!-- Leitungen -->
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M21,42 V63"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M21,126 V217"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M21,42 H245"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M21,217 H245"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M126,105 V217"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M245,105 V112"/>
+  <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M245,175 V217"/>
+
+  <!-- Stromquelle Iq: Kreis, Mittelstrich quer, Punkt, Pfeil nach oben -->
+  <g transform="translate(21,63)">
+    <circle cx="0" cy="35" r="14" style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M-14,35 H14"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 V21"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,49 V63"/>
+    <circle cx="0" cy="10.5" r="3.5" style="fill:#000"/>
+    <path style="fill:#000;stroke:#000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" d="M0,-14 L-3.5,0 H3.5 Z"/>
+  </g>
+  <text x="42" y="91" style="font-size:13.3333px;font-family:sans-serif;fill:#000">Iq</text>
+  <text x="42" y="108" style="font-size:13.3333px;font-family:sans-serif;fill:#000">200mA</text>
+
+  <!-- Knoten A -->
+  <text x="112" y="35" style="font-size:13.3333px;font-family:sans-serif;fill:#000">A</text>
+
+  <!-- R1 (vertikal) -->
+  <g transform="translate(126,42) rotate(90)">
+    <rect x="14" y="-7" width="35" height="14" style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 H14"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M49,0 H63"/>
+  </g>
+  <text x="140" y="63" style="font-size:13.3333px;font-family:sans-serif;fill:#000">R1</text>
+  <text x="140" y="80" style="font-size:13.3333px;font-family:sans-serif;fill:#000">100Ω</text>
+
+  <!-- R2 (vertikal) -->
+  <g transform="translate(245,42) rotate(90)">
+    <rect x="14" y="-7" width="35" height="14" style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 H14"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M49,0 H63"/>
+  </g>
+  <text x="259" y="63" style="font-size:13.3333px;font-family:sans-serif;fill:#000">R2</text>
+  <text x="259" y="80" style="font-size:13.3333px;font-family:sans-serif;fill:#000">100Ω</text>
+
+  <!-- Spannungsquelle Uq: Kreis, Mittelstrich längs, Plus-Punkt oben (R2-Seite) -->
+  <g transform="translate(245,112)">
+    <circle cx="0" cy="35" r="14" style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,21 V49"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,0 V21"/>
+    <path style="fill:none;stroke:#000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M0,49 V63"/>
+    <circle cx="0" cy="10.5" r="3.5" style="fill:#000"/>
+  </g>
+
+  <!-- Spannungspfeil Uq: dünn, außerhalb, von + (oben) nach − (unten), mit Abstand zum Kreis -->
+  <path style="fill:none;stroke:#000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" d="M203,119 V161"/>
+  <path style="fill:#000;stroke:#000;stroke-width:1;stroke-linecap:round;stroke-linejoin:round" d="M203,175 L199.5,161 H206.5 Z"/>
+  <text x="196" y="140" text-anchor="end" style="font-size:13.3333px;font-family:sans-serif;fill:#000">Uq</text>
+  <text x="196" y="157" text-anchor="end" style="font-size:13.3333px;font-family:sans-serif;fill:#000">4V</text>
+
+  <!-- Knotenpunkte -->
+  <circle cx="126" cy="42" r="3.5" style="fill:#000"/>
+  <circle cx="126" cy="217" r="3.5" style="fill:#000"/>
+</svg>

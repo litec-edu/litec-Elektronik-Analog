@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.0"
+   width="45"
+   height="80"
+   id="svg2"
+   sodipodi:docname="160_Schaltsymbole_Spule.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview10"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     showgrid="false"
+     inkscape:zoom="2.95"
+     inkscape:cx="22.20339"
+     inkscape:cy="40"
+     inkscape:window-width="1440"
+     inkscape:window-height="923"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg2" />
+  <defs
+     id="defs5" />
+  <path
+     d="M 9.5,5.664 L 9.5,74.664 M 35.5,74.664 C 35.5,58.164 35.5,81.664 35.5,65.164 C 38.95,65.164 41.75,62.364 41.75,58.914 C 41.75,55.464 38.95,52.664 35.5,52.664 M 35.5,27.664 C 38.95,27.664 41.75,24.864 41.75,21.414 C 41.75,17.964 38.95,15.164 35.5,15.164 C 35.5,-1.336 35.5,22.164 35.5,5.664 M 35.5,40.164 C 38.95,40.164 41.75,42.964 41.75,46.414 C 41.75,49.864 38.95,52.664 35.5,52.664 M 35.5,27.664 C 38.95,27.664 41.75,30.464 41.75,33.914 C 41.75,37.364 38.95,40.164 35.5,40.164"
+     id="path2384"
+     style="fill:none;stroke:#000000;stroke-width:1;stroke-linecap:round;stroke-linejoin:miter;marker:none;stroke-miterlimit:5;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;visibility:visible;display:inline;overflow:visible" />
+  <rect
+     width="15"
+     height="43"
+     x="2"
+     y="18.664"
+     id="rect3178"
+     style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none" />
+</svg>

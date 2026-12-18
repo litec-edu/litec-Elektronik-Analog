@@ -1,0 +1,3665 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="530.14203"
+   height="291.09601"
+   version="1.2"
+   id="svg620"
+   sodipodi:docname="105_Strom-Leitphase-D2-D3.svg"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   viewBox="-5 -5 530.14203 291.09601"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <sodipodi:namedview
+     id="namedview622"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="1.3267785"
+     inkscape:cx="306.00435"
+     inkscape:cy="100.61966"
+     inkscape:window-width="1440"
+     inkscape:window-height="898"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg620">
+    <inkscape:grid
+       type="xygrid"
+       id="grid1927"
+       empspacing="10"
+       originx="-59.999998"
+       originy="-18.208" />
+  </sodipodi:namedview>
+  <title
+     id="title2">Qt SVG Document</title>
+  <desc
+     id="desc4">Generated with Qt</desc>
+  <defs
+     id="defs6" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     font-family="'Sans Serif'"
+     font-size="9px"
+     font-weight="400"
+     font-style="normal"
+     id="g12"
+     style="fill-rule:evenodd;stroke:#000000"
+     transform="translate(-52.999998,-8.2079998)" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g14"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g16"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g20"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-30 0,30 "
+       id="polyline18"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g22"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g26"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="9,-6 -9,-6 "
+       id="polyline24"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g28"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g32"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="9,6 -9,6 "
+       id="polyline30"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g34"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g38"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-6 9,6 "
+       id="polyline36"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g40"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g44"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-6 -9,6 "
+       id="polyline42"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g48"
+     style="fill-rule:evenodd">
+    <text
+       fill="#000000"
+       fill-opacity="1"
+       stroke="none"
+       xml:space="preserve"
+       x="-34"
+       y="6.1093798"
+       font-family="'Sans Serif'"
+       font-size="16px"
+       font-weight="400"
+       font-style="normal"
+       id="text46">D<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan2866">1</tspan></text>
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g50"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(420,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g52"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(490,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g56"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-9,18 -9,-18 "
+       id="polyline54"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(420,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g58"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(490,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g62"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-9,-18 9,-18 "
+       id="polyline60"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(420,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g64"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(490,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g68"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="9,-18 9,18 "
+       id="polyline66"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(420,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g70"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(490,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g74"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="9,18 -9,18 "
+       id="polyline72"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(420,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g76"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(490,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g80"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,30 0,18 "
+       id="polyline78"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(420,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g82"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(490,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g86"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-18 0,-30 "
+       id="polyline84"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(490,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g90"
+     style="fill-rule:evenodd">
+    <text
+       fill="#000000"
+       fill-opacity="1"
+       stroke="none"
+       xml:space="preserve"
+       x="15"
+       y="-8.8906298"
+       font-family="'Sans Serif'"
+       font-size="16px"
+       font-weight="400"
+       font-style="normal"
+       id="text88">R<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan2876">L</tspan></text>
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g92"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g94"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g98"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-10,-18 -10,-30 "
+       id="polyline96"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g100"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g104"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-10,-30 -30,-30 "
+       id="polyline102"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g106"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g110"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="10,-18 10,-30 "
+       id="polyline108"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g112"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g116"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="10,-30 30,-30 "
+       id="polyline114"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g118"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g122"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-10,18 -10,30 "
+       id="polyline120"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g124"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g128"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-10,30 -30,30 "
+       id="polyline126"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g130"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g134"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="10,18 10,30 "
+       id="polyline132"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g136"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g140"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="10,30 30,30 "
+       id="polyline138"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g142"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g146"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-1,-20 -1,20 "
+       id="polyline144"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g148"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g152"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="1,-20 1,20 "
+       id="polyline150"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g154"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g158"
+     style="fill-rule:evenodd;stroke:#000000">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="m -10,-6 c 3.31371,0 6,-2.68629 6,-6 0,-3.3137 -2.68629,-6 -6,-6"
+       id="path156"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g160"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g164"
+     style="fill-rule:evenodd;stroke:#000000">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="m -10,6 c 3.31371,0 6,-2.68629 6,-6 0,-3.31371 -2.68629,-6 -6,-6"
+       id="path162"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g166"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g170"
+     style="fill-rule:evenodd;stroke:#000000">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="m -10,18 c 3.31371,0 6,-2.6863 6,-6 0,-3.31371 -2.68629,-6 -6,-6"
+       id="path168"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g172"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g176"
+     style="fill-rule:evenodd;stroke:#000000">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="m 10,-18 c -3.31371,0 -6,2.6863 -6,6 0,3.31371 2.68629,6 6,6"
+       id="path174"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g178"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g182"
+     style="fill-rule:evenodd;stroke:#000000">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="M 10,-6 C 6.68629,-6 4,-3.31371 4,0 4,3.31371 6.68629,6 10,6"
+       id="path180"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g184"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g188"
+     style="fill-rule:evenodd;stroke:#000000">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="m 10,6 c -3.31371,0 -6,2.68629 -6,6 0,3.3137 2.68629,6 6,6"
+       id="path186"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g190"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g194"
+     style="fill-rule:evenodd;stroke:#000000">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="m -16,-21.5 c 0,-1.3807 -1.1193,-2.5 -2.5,-2.5 -1.3807,0 -2.5,1.1193 -2.5,2.5 0,1.3807 1.1193,2.5 2.5,2.5 1.3807,0 2.5,-1.1193 2.5,-2.5"
+       id="path192"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g196"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g200"
+     style="fill-rule:evenodd;stroke:#000000">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="m 20,-21.5 c 0,-1.3807 -1.1193,-2.5 -2.5,-2.5 -1.3807,0 -2.5,1.1193 -2.5,2.5 0,1.3807 1.1193,2.5 2.5,2.5 1.3807,0 2.5,-1.1193 2.5,-2.5"
+       id="path198"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g202"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(139,123.792)"
+     font-family="'Sans Serif'"
+     font-size="10px"
+     font-weight="300"
+     font-style="normal"
+     id="g206"
+     style="fill-rule:evenodd;stroke:#000000">
+    <text
+       fill="#000000"
+       fill-opacity="1"
+       stroke="none"
+       xml:space="preserve"
+       x="0"
+       y="10.6875"
+       font-family="'Sans Serif'"
+       font-size="10px"
+       font-weight="300"
+       font-style="normal"
+       id="text204"
+       style="stroke:#000000">T</text>
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g208"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(160,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g212"
+     style="fill-rule:evenodd">
+    <text
+       fill="#000000"
+       fill-opacity="1"
+       stroke="none"
+       xml:space="preserve"
+       x="-13"
+       y="57.109402"
+       font-family="'Sans Serif'"
+       font-size="16px"
+       font-weight="400"
+       font-style="normal"
+       id="text210">Tr<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan2874">1</tspan></text>
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g214"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g216"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g220"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,30 0,12 "
+       id="polyline218"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g222"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g226"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-30 0,-12 "
+       id="polyline224"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g228"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#ff0000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g232"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-5,-18 -11,-18 "
+       id="polyline230"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g234"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#ff0000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g238"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-8,-21 -8,-15 "
+       id="polyline236"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g242"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-5,18 -11,18 "
+       id="polyline240"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g244"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="butt"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g248"
+     style="fill-rule:evenodd;stroke:#000000">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="M 7,-0.5 C 7,-2.433 5.433,-4 3.5,-4 1.567,-4 0,-2.433 0,-0.5"
+       id="path246"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g250"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="butt"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g254"
+     style="fill-rule:evenodd;stroke:#000000">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="M -7,-0.5 C -7,1.433 -5.433,3 -3.5,3 -1.567,3 0,1.433 0,-0.5"
+       id="path252"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g256"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g260"
+     style="fill-rule:evenodd;stroke:#000000">
+    <circle
+       cx="0"
+       cy="0"
+       r="12"
+       id="circle258"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(60.000002,141.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g268"
+     style="fill-rule:evenodd">
+    <text
+       fill="#000000"
+       fill-opacity="1"
+       stroke="none"
+       xml:space="preserve"
+       x="-60.768002"
+       y="-0.16"
+       font-family="'Sans Serif'"
+       font-size="16px"
+       font-weight="400"
+       font-style="normal"
+       id="text264">230 V</text>
+    <text
+       fill="#000000"
+       fill-opacity="1"
+       stroke="none"
+       xml:space="preserve"
+       x="-60.768002"
+       y="20.840019"
+       font-family="'Sans Serif'"
+       font-size="16px"
+       font-weight="400"
+       font-style="normal"
+       id="text266">50 Hz</text>
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g270"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g272"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g276"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-30 0,30 "
+       id="polyline274"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g278"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g282"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="9,-6 -9,-6 "
+       id="polyline280"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g284"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g288"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="9,6 -9,6 "
+       id="polyline286"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g290"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g294"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-6 9,6 "
+       id="polyline292"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g296"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g300"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-6 -9,6 "
+       id="polyline298"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,51.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g304"
+     style="fill-rule:evenodd">
+    <text
+       fill="#000000"
+       fill-opacity="1"
+       stroke="none"
+       xml:space="preserve"
+       x="-34"
+       y="6.1093798"
+       font-family="'Sans Serif'"
+       font-size="16px"
+       font-weight="400"
+       font-style="normal"
+       id="text302">D<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan2868">2</tspan></text>
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g306"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g308"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g312"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-30 0,30 "
+       id="polyline310"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g314"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g318"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="9,-6 -9,-6 "
+       id="polyline316"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g320"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g324"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="9,6 -9,6 "
+       id="polyline322"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g326"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g330"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-6 9,6 "
+       id="polyline328"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g332"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g336"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-6 -9,6 "
+       id="polyline334"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(240,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g340"
+     style="fill-rule:evenodd">
+    <text
+       fill="#000000"
+       fill-opacity="1"
+       stroke="none"
+       xml:space="preserve"
+       x="-35"
+       y="6.1093798"
+       font-family="'Sans Serif'"
+       font-size="16px"
+       font-weight="400"
+       font-style="normal"
+       id="text338">D<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan2870">3</tspan></text>
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g342"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g344"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g348"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-30 0,30 "
+       id="polyline346"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g350"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g354"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="9,-6 -9,-6 "
+       id="polyline352"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g356"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g360"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="9,6 -9,6 "
+       id="polyline358"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g362"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g366"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-6 9,6 "
+       id="polyline364"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g368"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g372"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-6 -9,6 "
+       id="polyline370"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(310,231.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g376"
+     style="fill-rule:evenodd">
+    <text
+       fill="#000000"
+       fill-opacity="1"
+       stroke="none"
+       xml:space="preserve"
+       x="-35"
+       y="6.1093798"
+       font-family="'Sans Serif'"
+       font-size="16px"
+       font-weight="400"
+       font-style="normal"
+       id="text374">D<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan2872">4</tspan></text>
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g378"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(360,261.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g380"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(360,261.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g386"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(360,261.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g392"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(360,261.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g398"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(360,261.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g404"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g406"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g410"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-20,150 50,150 "
+       id="polyline408"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g412"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g416"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-20,90 50,90 "
+       id="polyline414"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g418"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g422"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="110,90 160,90 "
+       id="polyline420"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g424"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g428"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="110,150 230,150 "
+       id="polyline426"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g430"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g434"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="230,180 230,150 "
+       id="polyline432"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g436"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g440"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="230,60 230,150 "
+       id="polyline438"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g442"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g446"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="160,60 160,90 "
+       id="polyline444"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g448"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g452"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="160,90 160,180 "
+       id="polyline450"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g454"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g458"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="160,0 230,0 "
+       id="polyline456"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g460"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(150,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g464"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="340,90 340,0 "
+       id="polyline462"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g466"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g472"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g476"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="160,240 230,240 "
+       id="polyline474"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g478"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(150,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g482"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="340,150 340,240 "
+       id="polyline480"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g484"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g490"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g494"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="280,240 230,240 "
+       id="polyline492"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g496"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g502"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g508"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g514"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g520"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g526"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g532"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g538"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g544"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g550"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g556"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="#000080"
+     fill-opacity="1"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g560"
+     style="fill:#000000;fill-rule:evenodd;stroke:#000000">
+    <circle
+       cx="230"
+       cy="0"
+       r="3"
+       id="circle558"
+       style="fill:#000000;stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g562"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g568"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g574"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g580"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g586"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="#000080"
+     fill-opacity="1"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g590"
+     style="fill:#000000;fill-rule:evenodd;stroke:#000000">
+    <circle
+       cx="230"
+       cy="240"
+       r="3"
+       id="circle588"
+       style="fill:#000000;stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g592"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="#000080"
+     fill-opacity="1"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g596"
+     style="fill:#000000;fill-rule:evenodd;stroke:#000000">
+    <circle
+       cx="160"
+       cy="90"
+       r="3"
+       id="circle594"
+       style="fill:#000000;stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g598"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="#000080"
+     fill-opacity="1"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g602"
+     style="fill:#000000;fill-rule:evenodd;stroke:#000000">
+    <circle
+       cx="230"
+       cy="150"
+       r="3"
+       id="circle600"
+       style="fill:#000000;stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g604"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g606"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g608"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(80.000002,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g614"
+     style="fill-rule:evenodd;stroke:#000000" />
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     font-family="'Sans Serif'"
+     font-size="9px"
+     font-weight="400"
+     font-style="normal"
+     id="g616"
+     style="fill-rule:evenodd;stroke:#000000"
+     transform="translate(-52.999998,-8.2079998)" />
+  <metadata
+     id="metadata747">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:title>Qt SVG Document</dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     id="g3617"
+     transform="matrix(1,0,0,-1,-4.0000009,265.292)">
+    <path
+       style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round"
+       d="m 190,143.5 3,-10 h -6 l 3,10"
+       id="path3515"
+       sodipodi:nodetypes="cccc" />
+    <path
+       style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round"
+       d="m 190,103.5 v 39"
+       id="path3613" />
+  </g>
+  <path
+     style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round"
+     d="m 210,111.792 -10,-3 v 6 l 10,-3"
+     id="path3515-6-3-3"
+     sodipodi:nodetypes="cccc" />
+  <text
+     fill="#000000"
+     fill-opacity="1"
+     stroke="none"
+     xml:space="preserve"
+     x="189.73601"
+     y="147.48801"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="text88-2-1-6"
+     style="fill-rule:evenodd;stroke-width:1;stroke-linecap:square;stroke-linejoin:bevel;stroke-opacity:1">-u<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan3747-2-7">ein</tspan>(t)</text>
+  <text
+     fill="#000000"
+     fill-opacity="1"
+     stroke="none"
+     xml:space="preserve"
+     x="155"
+     y="96.792"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="text88-2-1-6-5"
+     style="fill-rule:evenodd;stroke-width:1;stroke-linecap:square;stroke-linejoin:bevel;stroke-opacity:1;fill:#ff0000">-i<tspan
+   style="font-size:65%;baseline-shift:sub;fill:#ff0000"
+   id="tspan3747-2-7-3">ein</tspan>(t)=i<tspan
+   style="font-size:65%;baseline-shift:sub;fill:#ff0000"
+   id="tspan2004">zu</tspan>(t)</text>
+  <g
+     fill="none"
+     stroke="#ff0000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(390,121.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g234-3"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="5,-11 11,-11 "
+       id="polyline232"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#ff0000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(390,121.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g240"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="8,-14 8,-8 "
+       id="polyline238"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="3"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(390,121.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g246"
+     style="fill-rule:evenodd">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="11,-4 -11,-4 "
+       id="polyline244" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(390,121.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g252"
+     style="fill-rule:evenodd">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,-30 0,-4 "
+       id="polyline250" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(390,121.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g258"
+     style="fill-rule:evenodd">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,4 0,30 "
+       id="polyline256" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="3"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(390,121.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g264"
+     style="fill-rule:evenodd">
+    <path
+       vector-effect="none"
+       fill-rule="evenodd"
+       d="M 10.1775,8.69947 C 8.05621,5.87698 4.29114,4 0,4 -4.29134,4 -8.05656,5.87715 -10.1778,8.69986"
+       id="path262" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(-39.999998,-218.208)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g392-7"
+     style="fill-rule:evenodd">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="430,370 430,390 "
+       id="polyline390" />
+  </g>
+  <g
+     id="g7016-6"
+     transform="translate(177,33.477401)">
+    <path
+       style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round"
+       d="m 233,68.3146 v 50 l 2,-10"
+       id="path1775-7"
+       sodipodi:nodetypes="ccc" />
+    <path
+       style="fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round"
+       d="m 231,108.3146 2,10"
+       id="path1777-5" />
+  </g>
+  <text
+     xml:space="preserve"
+     style="font-size:16px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;text-anchor:start;fill:#000000;stroke:none;stroke-linecap:round;stroke-linejoin:round"
+     x="420"
+     y="138.79201"
+     id="text1833-3"><tspan
+       sodipodi:role="line"
+       id="tspan1831-5"
+       x="420"
+       y="138.79201">u<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan7822">aus</tspan>(t)</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-size:16px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:start;text-anchor:start;fill:#000000;stroke:none;stroke-linecap:round;stroke-linejoin:round"
+     x="420"
+     y="121.79201"
+     id="text1833-3-3"><tspan
+       sodipodi:role="line"
+       id="tspan1831-5-6"
+       x="420"
+       y="121.79201">u<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan7822-7">C</tspan>(t) = </tspan></text>
+  <path
+     style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round"
+     d="m 390,62.792 3,-10 h -6 l 3,10"
+     id="path3515-6-3"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round"
+     d="m 430,21.792 -10,-3 v 6 l 10,-3"
+     id="path3515-6-3-5"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round"
+     d="m 350,21.792 -10,-3 v 6 l 10,-3"
+     id="path3515-6-3-5-3"
+     sodipodi:nodetypes="cccc" />
+  <text
+     fill="#000000"
+     fill-opacity="1"
+     stroke="none"
+     xml:space="preserve"
+     x="410"
+     y="12.106606"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="text88-2"
+     style="fill-rule:evenodd;fill:#ff0000">i<tspan
+   style="font-size:65%;baseline-shift:sub;fill:#ff0000"
+   id="tspan1748">ab</tspan>(t)=i<tspan
+   style="font-size:65%;baseline-shift:sub;fill:#ff0000"
+   id="tspan3747">L</tspan>(t)</text>
+  <text
+     fill="#000000"
+     fill-opacity="1"
+     stroke="none"
+     xml:space="preserve"
+     x="330"
+     y="11.792"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="text88-2-5"
+     style="fill-rule:evenodd;fill:#ff0000">i<tspan
+   style="font-size:65%;baseline-shift:sub;fill:#ff0000"
+   id="tspan1789">zu</tspan>(t)</text>
+  <text
+     fill="#000000"
+     fill-opacity="1"
+     stroke="none"
+     xml:space="preserve"
+     x="356"
+     y="59.792"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="text88-2-5-9"
+     style="fill-rule:evenodd;fill:#ff0000">i<tspan
+   style="font-size:65%;baseline-shift:sub;fill:#ff0000"
+   id="tspan1789-1">C</tspan>(t)</text>
+  <text
+     fill="#000000"
+     fill-opacity="1"
+     stroke="none"
+     xml:space="preserve"
+     x="358"
+     y="125.79201"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="text46-7"
+     style="fill-rule:evenodd;stroke:none;stroke-width:1;stroke-linecap:square;stroke-linejoin:bevel;stroke-opacity:1">C<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan7900-0">1</tspan></text>
+  <g
+     fill="#000000"
+     fill-opacity="1"
+     stroke="#000000"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(-40,-268.208)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g510"
+     style="fill-rule:evenodd">
+    <circle
+       cx="430"
+       cy="290"
+       r="3"
+       id="circle508" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="2"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(390,261.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g384"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="0,0 0,10 "
+       id="polyline382"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="none"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="3"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(390,261.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g390"
+     style="fill-rule:evenodd;stroke:#000000">
+    <polyline
+       fill="none"
+       vector-effect="none"
+       points="-11,10 11,10 "
+       id="polyline388"
+       style="stroke:#000000" />
+  </g>
+  <g
+     fill="#000080"
+     fill-opacity="1"
+     stroke="#000080"
+     stroke-opacity="1"
+     stroke-width="1"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     transform="translate(110,21.792)"
+     font-family="'Sans Serif'"
+     font-size="16px"
+     font-weight="400"
+     font-style="normal"
+     id="g612"
+     style="fill:#000000;fill-rule:evenodd;stroke:#000000">
+    <circle
+       cx="280"
+       cy="240"
+       r="3"
+       id="circle610"
+       style="fill:#000000;stroke:#000000" />
+  </g>
+  <path
+     style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0.80126"
+     d="M 310,21.792 H 490"
+     id="path1495" />
+  <path
+     style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0.80126"
+     d="M 360,261.792 H 490"
+     id="path2051" />
+  <path
+     style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0.80126"
+     d="m 390,261.792 v -90"
+     id="path2053" />
+  <path
+     style="fill:#000000;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:0.80126"
+     d="m 390,91.792 v -70"
+     id="path2055" />
+  <path
+     style="fill:none;stroke:#ff0000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"
+     d="m 375,21.792 h 100 c 10,0 15,5 15,15 v 210 c 0,10 -5,15 -15,15 H 256 c -11,0 -16,-5 -16,-15 v -120 c -0.0446,-9.86853 -5,-15 -15,-15 h -40 c -10,0 -15,5 -15,15 v 30"
+     id="path792"
+     sodipodi:nodetypes="cccccccccccc" />
+  <path
+     style="fill:none;stroke:#ff0000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"
+     d="m 375,21.792 c 10,0 15,5 15,15 v 210 c 0,10 -5,15 -15,15"
+     id="path984"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:#ff0000;stroke:#ff0000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"
+     d="m 355,21.792 -16,-5 v 10 z"
+     id="path986"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:#ff0000;stroke:#ff0000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"
+     d="m 435,21.792 -16,-5 v 10 z"
+     id="path986-3"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:#ff0000;stroke:#ff0000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"
+     d="m 198.99965,111.792 16,-5 v 10 z"
+     id="path986-3-7"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:#ff0000;stroke:#ff0000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"
+     d="m 390,66.792 5,-16 h -10 z"
+     id="path986-6"
+     sodipodi:nodetypes="cccc" />
+  <path
+     style="fill:none;stroke:#ff0000;stroke-width:3;stroke-linecap:round;stroke-linejoin:round"
+     d="m 170,156.792 c 0,10 5,15 15,15 h 110 c 10,0 15,-5 15,-15 v -120 c 0,-10 5,-15 15,-15 h 50"
+     id="path1873"
+     sodipodi:nodetypes="ccccccc" />
+</svg>

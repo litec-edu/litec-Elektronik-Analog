@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="42.174999mm"
+   height="25.215981mm"
+   viewBox="0 0 42.174999 25.21598"
+   version="1.1"
+   id="svg8"
+   inkscape:version="1.2.2 (b0a8486541, 2022-12-01)"
+   sodipodi:docname="020_Diode-Anode-und-Kathode.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="2.905121"
+     inkscape:cx="140.09743"
+     inkscape:cy="43.715907"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="true"
+     inkscape:window-width="1440"
+     inkscape:window-height="923"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:snap-text-baseline="true"
+     inkscape:showpageshadow="2"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1">
+    <inkscape:grid
+       type="xygrid"
+       id="grid8462"
+       units="mm"
+       spacingx="1"
+       spacingy="1"
+       originx="-8.0000013"
+       originy="-0.82635196" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Ebene 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-8,-0.826352)">
+    <g
+       id="g1177"
+       transform="rotate(-90,15.428516,10.572836)">
+      <path
+         style="fill:#000000;stroke:#000000;stroke-width:0.35;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+         d="M 5,10 H 25"
+         id="path244" />
+      <path
+         style="fill:#000000;stroke:#ff0000;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+         d="m 13.000551,7.3141028 -0.0039,5.6295012"
+         id="path800"
+         sodipodi:nodetypes="cc" />
+      <path
+         style="fill:#000000;stroke:#ff0000;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+         d="M 11.001352,6.14432 18,10"
+         id="path802"
+         sodipodi:nodetypes="cc" />
+      <path
+         style="fill:#000000;stroke:#ff0000;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+         d="M 11.001352,14.14432 18,10"
+         id="path804"
+         sodipodi:nodetypes="cc" />
+      <path
+         style="fill:#000000;stroke:#000000;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+         d="M 18,6.9999999 V 13"
+         id="path806" />
+    </g>
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;fill:#ff0000;stroke:none;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+       x="8"
+       y="26"
+       id="text1066"><tspan
+         sodipodi:role="line"
+         id="tspan1064"
+         style="fill:#ff0000;stroke:none;stroke-width:0.35"
+         x="8"
+         y="26">Anode</tspan></text>
+    <path
+       style="fill:#ff0000;stroke:none;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+       d="M 34.999998,21 V 1"
+       id="path1242" />
+    <path
+       style="fill:#ff0000;stroke:#000000;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+       d="m 29.999999,11 h 20"
+       id="path1244"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#008080;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+       d="m 36.999999,8 v 6"
+       id="path1246" />
+    <path
+       style="fill:none;stroke:#008080;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+       d="m 41.999999,8 -5,3 5,3"
+       id="path1248" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+       d="m 41.999999,8 v 6"
+       id="path1250" />
+    <text
+       xml:space="preserve"
+       style="font-size:4.23333px;fill:#008080;stroke:none;stroke-width:0.349999;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-dashoffset:22.6772"
+       x="33"
+       y="25"
+       id="text1306"><tspan
+         sodipodi:role="line"
+         id="tspan1304"
+         style="fill:#008080;stroke:none;stroke-width:0.35"
+         x="33"
+         y="25">Kathode</tspan></text>
+  </g>
+</svg>

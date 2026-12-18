@@ -1,0 +1,16 @@
+LTspice 26.1.1 for Windows
+Circuit: Z:\home\zukw\Nextcloud\00_daten\HTL\020_Theoriegst\040_Elektronik_Analog\010_Unterrichtsmaterialien\litec_Elektronik-Analog\0080_Übungsbeispiele_Transistor-DC\Simulationen\Vergleich-LTspice-QucsS\910_LTspice-BC547B-Schaltung.net
+Start Time: Sat Dec 12 06:30:48 2026
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.091 seconds.
+Total iterations: 7
+
+Files loaded:
+Z:\home\zukw\Nextcloud\00_daten\HTL\020_Theoriegst\040_Elektronik_Analog\010_Unterrichtsmaterialien\litec_Elektronik-Analog\0080_Übungsbeispiele_Transistor-DC\Simulationen\Vergleich-LTspice-QucsS\910_LTspice-BC547B-Schaltung.net
+C:\users\zukw\AppData\Local\LTspice\lib\cmp\standard.bjt
+
