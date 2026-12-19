@@ -1,0 +1,84 @@
+---
+title: "Übungsbeispiele Transistor DC-Analyse"
+author: Wolfgang Zukrigl
+date: 07.12.2026
+# Für Markdown-Preview-Enhanced - Pandoc-Export
+colorlinks: true
+toc: true
+toc-depth: 2
+lang: de
+papersize: A4
+fontsize: 12pt
+geometry: 
+- left=3cm
+- right=3cm
+- top=2cm
+- bottom=2cm
+---
+
+# Vorbemerkungen
+
+In dieser Aufgaben-Sammlung sind Schaltungen mit Bipolar-Transistoren enthalten, die mit **DC-Analyse** zu berechnen sind. Das entspricht den beiden folgenden Spice-Simulations-Arten:
+
+- Arbeitspunkt-Analyse (`.op`)
+- DC-Sweep oder Parametric-sweep (`.dc`)
+
+**Bauteildaten:** Falls nicht anders im Beispiel angegeben verwenden Sie: 
+
+1. Dioden: Durchlassspannung 0,7V
+
+1. Transistoren:
+
+   - Basis-Emitter-Strecke: Durchlassspannung 0,7V
+   - Sättigungsspannung: 0,2V
+   - Die Stromverstärkung ist im Schaltplan angegeben (`BF`)
+
+Wenn nicht anders angegeben, berechnen Sie in den Schaltungen **außer den zusätzlich gefragten Dingen immer alle Ströme und Potenziale**
+
+**Lösungen** sind am Ende des jeweiligen Kapitels
+
+---
+
+## Übungsbeispiele zur Arbeitspunkt-Analyse (`.op`)
+
+1. Berechnen Sie für $U_{ein} = 0\,\text{V}$ und $U_{ein} = 5\,\text{V}$ (außer den Strömen und Potenzialen) für den Fall mit dem Sättigungsbetrieb auch den **Übersteuerungsfaktor**.
+
+   ![](Bilder/010_einfacher-npn-Schalter.svg){width=60%}
+
+   ---
+
+1. Die Schaltung enthält einen **LDR (lichtabhängigen Widerstand)** vom Typ GL5528 (ein solcher oder ähnlicher Typ aus auch im Arduino-Kit enthalten). Dieser hat im Dunkeln einen Widerstand von 1 MOhm, bei schwachem Raumlicht (10 lux) einen Widerstand von etwa 10 bis 20 kOhm, und bei typischem Bürolicht (300 bis 500 lux) etwa 1 bis 3 kOhm.
+
+   Die LED hat eine **Durchlassspannung von 1,8V**.
+
+   **Funktionsweise der Schaltung:** Mit zunehmendem Licht sinkt $R_{LDR}$ ausgehend von $1 M\Omega$ . Ab einem bestimmten Wert beginnt der Transistor zu leiten (aktiver Betrieb, LED beginnt zu leuchten). Mit zunehmenden Licht wird die LED heller (mehr Basisstrom und dadurch mehr Kollektorstrom bzw. LED-Strom). Wenn $R_{LDR}$ einen gewissen Wert unterschreitet, gelangt der Transistor in Sättigung und die LED wird mit weiter zunehmenden nicht mehr heller.
+
+   **Aufgabenstellung:**
+
+   - Die LED soll für $R_{LDR} < 10kOhm$ leuchten. Der Transistor soll also bei 10 kOhm vom Sperrbetrieb in den aktiven Betrieb wechseln. Dimensionieren Sie zuerst den nötigen Wert von $R_1$ (keinen Normwert wählen).
+
+   - Auf welchen Wert muss $R_{LDR}$ absinken, damit der Transistor in Sättigung gelangt. Wie groß ist dann der LED-Strom?
+
+   - Berechnen Sie alle Ströme und Potenziale für $R_{LDR} = 9 k\Omega$
+
+   - Wie groß ist der Übersteuerungsfaktor für $R_{LDR} = 1 k\Omega$
+
+   ![](Bilder/020_pnp-mit-LDR.svg){width=60%}
+
+   ---
+
+1. TODO: pnp-Schalter, ohmsch-induktive Last mit Freilaufdiode
+
+   ---
+
+1. TODO: Verstärkerschaltungen mit Koppelkondensatoren
+
+   ---
+
+### Lösungen zu den Übungsbeispielen zur Arbeitspunkt-Analyse (`.op`)
+
+1. Uein=0V: V(B)=0V; V(C)=5V; IB=0; IC=0
+
+   Uein=5V: V(B)=0,7V; V(C)=0,2V; IB=360µA; IC=4,8mA; ü=13.3
+
+1. 

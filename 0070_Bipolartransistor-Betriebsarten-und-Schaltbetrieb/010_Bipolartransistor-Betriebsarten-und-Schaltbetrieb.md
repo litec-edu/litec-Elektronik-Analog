@@ -1,5 +1,5 @@
 ---
-title: "Bipolartransistor als Schalter"
+title: "Bipolartransistor - Betriebsarten und Schalter"
 author: Wolfgang Zukrigl
 date: 07.12.2026
 # Für Markdown-Preview-Enhanced - Pandoc-Export
